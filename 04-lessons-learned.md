@@ -6,7 +6,7 @@ two production agents on the [claude agent sdk](https://platform.claude.com/docs
 
 people treat `CLAUDE.md` as a readme. it isn't. it's the source code the agent reads. every sub-agent inherits it. it's loaded into every turn's context. write it like a senior teammate's onboarding doc: domain rules, brand voice, output contracts, tool selection guidance, anti-patterns.
 
-my CLAUDE.md for the adherence agent is 80 lines. the orchestrator prompt is 12. that ratio is right.
+my CLAUDE.md for the adherence agent is about 60 lines. the orchestrator prompt is 15. that ratio is right.
 
 ## 2. sub-agents are context isolation, not just delegation
 

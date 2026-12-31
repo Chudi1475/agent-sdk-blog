@@ -47,7 +47,7 @@ let it run for ~30 seconds. while it runs, switch to the architecture diagram an
 
 ### "i put everything in CLAUDE.md"
 
-show the file. ~80 lines. "this is what every sub-agent reads. domain rules, brand voice, output contract. the orchestrator's prompt is 12 lines. that's the right ratio."
+show the file. ~55 lines. "this is what every sub-agent reads. domain rules, brand voice, output contract. the orchestrator's prompt is 10 lines. that's the right ratio."
 
 ### "brand voice as a hook, not a prompt"
 
