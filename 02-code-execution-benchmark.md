@@ -25,10 +25,12 @@ turn 3: get stripe sub for client_01
 turn 4: get obsidian/client_02
 turn 5: get stripe sub for client_02
 ...
-turn 31: assemble CSV
+turn 30: get obsidian/client_15
+turn 31: get stripe sub for client_15
+turn 32: assemble CSV
 ```
 
-31 turns. every turn re-sends the full system prompt + accumulated tool results. by the end you're paying for ~30x the prefix.
+32 turns: 31 tool calls (the number in the table below) plus the final answer. every turn re-sends the full system prompt + accumulated tool results. by the end you're paying for ~30x the prefix.
 
 ### code execution
 

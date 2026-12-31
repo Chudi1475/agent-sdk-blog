@@ -24,6 +24,9 @@ FOUR_PARALLEL = (
     "the previous digest from supabase. post 1 and interview-prep.md say the same"
 )
 CONTRADICTIONS = [
+    ("02-code-execution-benchmark.md", r"turn 31: assemble CSV",
+     "the listing's own pattern puts client_N at turns 2N and 2N+1, so client_15's stripe "
+     "fetch is turn 31 and assembly is turn 32 (31 tool calls, as in the table)"),
     ("01-building-multi-agent-system.md", r"orchestrator prompt is now ~30 lines",
      "chudifit-digest src/run-digest.ts PROMPT is 10 lines; youtube script says 12 for the same prompt"),
     ("youtube-walkthrough-script.md", r"show the file\. ~80 lines",
