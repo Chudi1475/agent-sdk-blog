@@ -4,7 +4,7 @@ three things you walk into every interview with: a 60-second pitch, a 5-minute s
 
 ## 60-second pitch
 
-"i built a multi-agent system on the claude agent sdk that automates weekly KPI reporting for my fitness coaching business. four sub-agents pull from stripe, calendly, ad networks, and supabase in parallel, then a writer agent composes a digest. lifecycle hooks enforce brand rules. it runs on a github actions cron and posts to slack. opentelemetry traces every run.
+"i built a multi-agent system on the claude agent sdk that automates weekly KPI reporting for my fitness coaching business. three analyst sub-agents pull from stripe, calendly, and ad networks in parallel, then a fourth, the writer, composes a digest using last week's digest from supabase. lifecycle hooks enforce brand rules. it runs on a github actions cron and posts to slack. opentelemetry traces every run.
 
 then i built a second agent that uses code execution for batched data work and measured it against traditional tool calling on the same task: 78% fewer tokens, 52% faster wall clock at n=15 clients. that one also has a custom permission callback that gates writes, and a next.js dashboard for the message-draft review queue.
 
