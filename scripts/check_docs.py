@@ -24,6 +24,14 @@ FOUR_PARALLEL = (
     "the previous digest from supabase. post 1 and interview-prep.md say the same"
 )
 CONTRADICTIONS = [
+    ("01-building-multi-agent-system.md", r"orchestrator prompt is now ~30 lines",
+     "chudifit-digest src/run-digest.ts PROMPT is 10 lines; youtube script says 12 for the same prompt"),
+    ("youtube-walkthrough-script.md", r"show the file\. ~80 lines",
+     "chudifit-digest CLAUDE.md (the file shown in this segment) is 55 lines"),
+    ("youtube-walkthrough-script.md", r"orchestrator's prompt is 12 lines",
+     "chudifit-digest src/run-digest.ts PROMPT is 10 lines"),
+    ("04-lessons-learned.md", r"adherence agent is 80 lines\. the orchestrator prompt is 12",
+     "chudifit-adherence CLAUDE.md is 58 lines; src/run-checkin.ts PROMPT is 15 lines"),
     ("interview-prep.md", r"four sub-agents pull from stripe, calendly, ad networks, and supabase in parallel", FOUR_PARALLEL),
     ("linkedin-post.md", r"four sub-agents pull stripe revenue, calendly sessions, meta \+ google ad spend, and supabase state in parallel", FOUR_PARALLEL),
     ("linkedin-post.md", r"4 sub-agents pulling stripe, calendly, ads, supabase in parallel", FOUR_PARALLEL),
