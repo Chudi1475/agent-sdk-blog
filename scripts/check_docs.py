@@ -18,7 +18,15 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # (file, regex that must NOT match, why)
+FOUR_PARALLEL = (
+    "chudifit-digest has four sub-agents: three analysts (stripe, calendly, ads) "
+    "dispatched in parallel by src/run-digest.ts, then digest-writer, which reads "
+    "the previous digest from supabase. post 1 and interview-prep.md say the same"
+)
 CONTRADICTIONS = [
+    ("interview-prep.md", r"four sub-agents pull from stripe, calendly, ad networks, and supabase in parallel", FOUR_PARALLEL),
+    ("linkedin-post.md", r"four sub-agents pull stripe revenue, calendly sessions, meta \+ google ad spend, and supabase state in parallel", FOUR_PARALLEL),
+    ("linkedin-post.md", r"4 sub-agents pulling stripe, calendly, ads, supabase in parallel", FOUR_PARALLEL),
     (
         "03-beyond-permission-prompts.md",
         r"silently clips it to 60",

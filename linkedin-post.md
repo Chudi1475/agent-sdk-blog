@@ -6,7 +6,7 @@
 
 shipped a production multi-agent system on the claude agent sdk this week.
 
-four sub-agents pull stripe revenue, calendly sessions, meta + google ad spend, and supabase state in parallel. a writer composes a markdown digest. a lifecycle hook intercepts every tool output and blocks brand voice violations. github actions cron fires sunday 9 PM central. opentelemetry traces every run.
+three sub-agents pull stripe revenue, calendly sessions, and meta + google ad spend in parallel. a fourth, the writer, composes a markdown digest using last week's digest from supabase. a lifecycle hook intercepts every tool output and blocks brand voice violations. github actions cron fires sunday 9 PM central. opentelemetry traces every run.
 
 real business value: it replaces ~3 hours of manual weekly reporting for my fitness coaching business.
 
@@ -35,7 +35,7 @@ source: github.com/Chudi1475/chudifit-adherence
 
 1/ shipped 2 production multi-agent systems on the claude agent sdk in 60 days. both running on a weekly cron for my fitness coaching business. open source.
 
-2/ #1 — weekly KPI digest. 4 sub-agents pulling stripe, calendly, ads, supabase in parallel. writer composes. PostToolUse hook enforces brand voice. github actions cron. opentelemetry to honeycomb.
+2/ #1 — weekly KPI digest. 3 sub-agents pulling stripe, calendly, ads in parallel. a 4th, the writer, composes. PostToolUse hook enforces brand voice. github actions cron. opentelemetry to honeycomb.
 
 3/ #2 — per-client adherence + churn risk. obsidian CRM via mcp-obsidian. canUseTool callback gates writes. code execution sub-agent for batched work.
 
