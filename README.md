@@ -31,3 +31,7 @@ four posts on shipping production agents with the claude agent sdk, plus intervi
 6. publish posts 3 and 4
 7. update resume from [resume-bullets.md](resume-bullets.md)
 8. use [interview-prep.md](interview-prep.md) for the calls
+
+## checks
+
+`python3 scripts/check_docs.py` checks that relative links and anchors resolve and that statements already found to contradict the linked source code do not come back. standard library only, no network.
