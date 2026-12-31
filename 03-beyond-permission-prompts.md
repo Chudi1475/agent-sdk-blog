@@ -45,11 +45,11 @@ a prompt saying "do not call execute_sql" is a hint. the model will mostly liste
 
 ### 2. hard caps on tool input
 
-the callback sees the tool input before the call runs. i use this to cap `timeout_s` on the code execution tool: if the model passes `timeout_s: 300`, the call is denied with "code execution wall clock capped at 60s" and never reaches the sandbox. the callback could also rewrite the input through `updatedInput` and clip the value silently, but i chose a visible deny: it shows up in the trace, and the model learns the limit from the reason (see 3).
+the callback sees the tool input before the call runs. i use this to cap `timeout_s` on the code execution tool: if the model passes `timeout_s: 300`, the call is denied with "code execution wall clock capped at 60s" and never reaches the sandbox. the callback could also rewrite the input through `updatedInput` and clip the value silently, but this callback uses a visible deny instead, and the model learns the limit from the reason (see 3).
 
 ### 3. a deny reason that propagates back to the model
 
-when the callback denies, the SDK surfaces the reason to the model as part of the tool error. the model reads "stripe mutations are blocked; use the typed save_* tools" and pivots. it doesn't retry the denied tool in a loop.
+when the callback denies, the SDK surfaces the reason to the model as part of the tool error. the model reads "raw sql is blocked; use the typed save_* tools" and pivots. it doesn't retry the denied tool in a loop.
 
 ## the asymmetry that matters
 

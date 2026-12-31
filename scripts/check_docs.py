@@ -25,6 +25,12 @@ CONTRADICTIONS = [
         "chudifit-adherence src/permissions.ts codeExecRule denies timeout_s > 60 "
         "with 'code execution wall clock capped at 60s'; it never rewrites the input",
     ),
+    (
+        "03-beyond-permission-prompts.md",
+        r"stripe mutations are blocked; use the typed save_\* tools",
+        "permissions.ts has two separate reasons: stripeRule says 'stripe mutations are "
+        "blocked', supabaseRule says 'raw sql is blocked; use the typed save_* tools'",
+    ),
 ]
 
 
